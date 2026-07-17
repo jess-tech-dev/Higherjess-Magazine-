@@ -94,15 +94,29 @@ const magazineArticles = [
         ]
     }
 ];
+{
+    id: "post-7",
+    title: "Can a Smartphone Build a Global Business?",
+    summary: "Entrepreneurs across emerging markets are proving that modern smartphones can power websites, online stores, and digital services.",
+    section: "Technology",
+    subsection: "Entrepreneurship",
+    date: "July 17, 2026",
+    image: "smartphone-business.jpg",
+    content: [
+        "For years, building a digital business required expensive computers, office space, and specialized equipment. Today, that reality is changing rapidly.",
+        "With cloud platforms, mobile development tools, and online marketplaces, entrepreneurs can create websites, manage projects, communicate with clients, and even deploy applications directly from their smartphones.",
+        "The rise of mobile-first entrepreneurship is opening new opportunities for talented individuals who may not have access to traditional business resources but possess determination, creativity, and internet connectivity.",
+        "As technology continues to evolve, the smartphone is becoming more than a communication device. For many ambitious entrepreneurs, it is now a complete business workstation."
+    ]
+}
+
 
 // Complete taxonomy structure for generating navigation dynamically
 const menuTaxonomy = {
     "World": ["Countries", "Cities", "Traditions", "Discoveries"],
     "Arts & Culture": ["Painting", "Drawing", "Museums", "Design"],
     "Photography": ["Nature", "Cities", "People", "Wildlife"],
-    "Entertainment": ["Movies", "Animation", "Documentaries"],
-    "Food": ["African Cuisine", "International Cuisine", "Recipes"],
-    "Technology": ["AI", "Web Development", "Startups", "Innovation"],
+    "Entertainment": ", "Innovation"],
     "Africa": ["Culture", "Business", "Tourism", "Success Stories"],
     "Inspiration": ["Faith", "Quotes", "Personal Growth", "Testimonies"]
 };
