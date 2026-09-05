@@ -50,28 +50,29 @@ const magazineArticles = [
         readTime: "6 min",
         image: "f5d632798191ab4a2e96a0da460e82ee.jpg"
     },
-
-   {
-        id: "post-4",
+    {
+        id: "post-6",
         title: "The Culinary Masterclass of Congolese Liboke",
         summary: "Exploring the traditional methods of slow-cooking spiced fish wrapped in banana leaves over open embers.",
         section: "Food",
         subsection: "African Cuisine",
         date: "June 22, 2026",
+        readTime: "5 min",
         image: "food-liboke-cooking.jpg",
         content: [
-            "Liboke standseas a masterpiece of traditional culinary engineering. Originating from the heart of the Congo basin, this technique involves meticulously wrapping fresh river fish, locally sourced hot peppers, onions, and rich spices tightly within broad banana leaves.",
+            "Liboke stands as a masterpiece of traditional culinary engineering. Originating from the heart of the Congo basin, this technique involves meticulously wrapping fresh river fish, locally sourced hot peppers, onions, and rich spices tightly within broad banana leaves.",
             "The leaves don't just act as a cooking container—they seal in every drop of moisture and infuse the dish with a distinct, smoky, earthy aroma as it slow-cooks directly over hot wood embers.",
             "In modern culinary spaces, chefs are rediscovering this zero-waste, ancestral method to bring authentic, high-impact flavors to international audiences while preserving traditional food identity."
         ]
     },
     {
-        id: "post-5",
+        id: "post-7",
         title: "Capturing Golden Hour Textures in Landscape Photography",
         summary: "How to balance challenging high-contrast shadows and lens flare when shooting dynamic natural environments.",
         section: "Photography",
         subsection: "Nature",
         date: "June 21, 2026",
+        readTime: "4 min",
         image: "nature-golden-hour.jpg",
         content: [
             "Golden hour offers some of the most dramatic lighting conditions for nature photographers, but it requires precise technical execution to avoid blown-out highlights or lost shadow details.",
@@ -80,43 +81,44 @@ const magazineArticles = [
         ]
     },
     {
-        id: "post-6",
+        id: "post-8",
         title: "The Digital Boom: Tech Ecosystems Rising Across Africa",
         summary: "How localized hubs and mobile-first innovations are scaling small businesses and changing trade structures.",
         section: "Africa",
         subsection: "Business",
         date: "June 20, 2026",
+        readTime: "5 min",
         image: "africa-business-tech.jpg",
         content: [
             "Across major metropolitan centers, a quiet revolution is happening in the SME sector. Local developers are building custom point-of-sale systems, streamlined accounting ledgers, and lightweight ERP solutions explicitly tailored for mobile smartphone users.",
             "These tools eliminate the need for heavy, expensive desktop setups, allowing local market merchants and service providers to track inventory, optimize daily balances, and handle secure digital transactions right from their pockets.",
             "By bridging the gap between raw local trade and high-efficiency code infrastructures, these startups are laying down a robust foundational footprint for sustainable economic expansion."
         ]
+    },
+    {
+        id: "post-9",
+        title: "Can a Smartphone Build a Global Business?",
+        summary: "Entrepreneurs across emerging markets are proving that modern smartphones can power websites, online stores, and digital services.",
+        section: "Technology",
+        subsection: "Entrepreneurship",
+        date: "July 17, 2026",
+        readTime: "4 min",
+        image: "smartphone-business.jpg",
+        content: [
+            "For years, building a digital business required expensive computers, office space, and specialized equipment. Today, that reality is changing rapidly.",
+            "With cloud platforms, mobile development tools, and online marketplaces, entrepreneurs can create websites, manage projects, communicate with clients, and even deploy applications directly from their smartphones.",
+            "The rise of mobile-first entrepreneurship is opening new opportunities for talented individuals who may not have access to traditional business resources but possess determination, creativity, and internet connectivity.",
+            "As technology continues to evolve, the smartphone is becoming more than a communication device. For many ambitious entrepreneurs, it is now a complete business workstation."
+        ]
     }
 ];
-{
-    id: "post-7",
-    title: "Can a Smartphone Build a Global Business?",
-    summary: "Entrepreneurs across emerging markets are proving that modern smartphones can power websites, online stores, and digital services.",
-    section: "Technology",
-    subsection: "Entrepreneurship",
-    date: "July 17, 2026",
-    image: "smartphone-business.jpg",
-    content: [
-        "For years, building a digital business required expensive computers, office space, and specialized equipment. Today, that reality is changing rapidly.",
-        "With cloud platforms, mobile development tools, and online marketplaces, entrepreneurs can create websites, manage projects, communicate with clients, and even deploy applications directly from their smartphones.",
-        "The rise of mobile-first entrepreneurship is opening new opportunities for talented individuals who may not have access to traditional business resources but possess determination, creativity, and internet connectivity.",
-        "As technology continues to evolve, the smartphone is becoming more than a communication device. For many ambitious entrepreneurs, it is now a complete business workstation."
-    ]
-}
-
 
 // Complete taxonomy structure for generating navigation dynamically
 const menuTaxonomy = {
     "World": ["Countries", "Cities", "Traditions", "Discoveries"],
     "Arts & Culture": ["Painting", "Drawing", "Museums", "Design"],
     "Photography": ["Nature", "Cities", "People", "Wildlife"],
-    "Entertainment": ", "Innovation"],
+    "Entertainment": ["Cinema", "Music", "Events", "Innovation"],
     "Africa": ["Culture", "Business", "Tourism", "Success Stories"],
     "Inspiration": ["Faith", "Quotes", "Personal Growth", "Testimonies"]
 };
