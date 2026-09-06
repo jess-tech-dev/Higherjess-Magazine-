@@ -119,7 +119,7 @@ const magazineArticles = [
     subsection: "Web Development",
     date: "September 6, 2026",
     readTime: "5 min",
-    image: "higherjess-tech-update-2026.jpg",
+    image: "higherjess-tech-update-2026.png",
     content: [
         "Our new framework priority centers on leveraging artificial intelligence to build lightweight, localized ERP solutions and streamlined digital ledgers. By minimizing full-stack latency and optimizing point-of-sale efficiency, modern development setups allow engineers to scale trade structures rapidly.",
         "This approach emphasizes zero-waste, adaptable data architectures that empower small businesses directly from their mobile devices. By bridging high-performance code ecosystems with local operational needs, we continue to establish a robust foundation for sustainable economic growth across emerging markets."
