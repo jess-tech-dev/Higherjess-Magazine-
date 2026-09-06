@@ -103,7 +103,7 @@ const magazineArticles = [
         subsection: "Entrepreneurship",
         date: "July 17, 2026",
         readTime: "4 min",
-        image: "smartphone-business.jpg",
+        image: "smartphone-business.png",
         content: [
             "For years, building a digital business required expensive computers, office space, and specialized equipment. Today, that reality is changing rapidly.",
             "With cloud platforms, mobile development tools, and online marketplaces, entrepreneurs can create websites, manage projects, communicate with clients, and even deploy applications directly from their smartphones.",
