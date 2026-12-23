@@ -125,6 +125,26 @@ const magazineArticles = [
         "This approach emphasizes zero-waste, adaptable data architectures that empower small businesses directly from their mobile devices. By bridging high-performance code ecosystems with local operational needs, we continue to establish a robust foundation for sustainable economic growth across emerging markets."
     ]
 }
+    },
+    
+{
+    id: "post-11",
+    title: "Merry Christmas from Higherjess Business!",
+    summary: "A season of gratitude, joy, and new possibilities. Higherjess Business celebrates Christmas with our clients, partners, students, and community while looking forward to a brighter and more prosperous year ahead.",
+    section: "Events",
+    subsection: "Holiday Greetings",
+    date: "December 25, 2026",
+    readTime: "2 min",
+    image: "christmas.jpg",
+    content: [
+        "As the Christmas season arrives, all of us at Higherjess Business would like to extend our warmest wishes to our clients, partners, students, and community. This is a special time to celebrate achievements, appreciate meaningful connections, and share hope for the future.",
+        "Throughout this journey, we have remained committed to building digital solutions, supporting education, empowering businesses, and creating opportunities through technology and innovation. Every connection and every milestone inspires us to keep growing.",
+        "May this Christmas bring peace, joy, and renewed hope into your homes. As we look toward the New Year, we remain excited about the opportunities ahead and the possibilities we can create together.",
+        "From Higherjess Business and all its branches, Merry Christmas and a prosperous New Year!",
+        "Together, let's build a more connected and prosperous world."
+    ]
+}
+
 ];
 
 // Complete taxonomy structure for generating navigation dynamically
